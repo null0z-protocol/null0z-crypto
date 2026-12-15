@@ -7,6 +7,8 @@ This repository is a published copy. Development happens in
 [null0z-protocol/null0z](https://github.com/null0z-protocol/null0z), where issues and pull requests go; each
 release of Null0z publishes this copy and its crates together.
 
+It builds alone: `cargo build` at the top of a clone, where its four crates are one workspace.
+
 ## Crates
 
 | Crate | What it is | Specification |

@@ -1,0 +1,23 @@
+# The four crates of this copy as one workspace, with the settings they take from null0z's.
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+publish = false
+
+# Optimized even in debug builds (overflow checks stay on): unoptimized SLH-DSA key generation takes seconds.
+[profile.dev]
+opt-level = 3
+
+[profile.release]
+overflow-checks = true
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "deny"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }
